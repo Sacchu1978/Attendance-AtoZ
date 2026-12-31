@@ -1,0 +1,166 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f5f9;
+  color: #253047;
+}
+
+header {
+  background: #12345a;
+  color: white;
+  padding: 24px 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+header p {
+  margin: 0;
+}
+
+main {
+  width: 94%;
+  max-width: 1150px;
+  margin: 25px auto;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  margin-bottom: 22px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px #00000012;
+}
+
+h2 {
+  color: #12345a;
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 18px;
+}
+
+label {
+  font-weight: bold;
+  align-self: end;
+}
+
+input, select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd3df;
+  border-radius: 6px;
+  font-size: 15px;
+  background: white;
+}
+
+button {
+  padding: 12px 16px;
+  background: #1266b1;
+  color: white;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 5px 4px 5px 0;
+}
+
+button:hover {
+  background: #0b4d88;
+}
+
+form button {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+}
+
+.secondary {
+  background: #586779;
+}
+
+.delete-btn {
+  background: #c73535;
+  padding: 7px 10px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+th, td {
+  border: 1px solid #e0e5ec;
+  padding: 10px;
+  text-align: left;
+  font-size: 13px;
+}
+
+th {
+  background: #eaf1f8;
+}
+
+#faceCamera {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  min-height: 220px;
+  margin: 15px 0;
+  background: #222;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.consent {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 15px 0;
+  font-weight: normal;
+}
+
+.consent input {
+  width: auto;
+}
+
+.button-group {
+  margin: 10px 0;
+}
+
+#employeeMessage, #faceMessage, #modelStatus {
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 650px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  form button {
+    grid-column: auto;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
